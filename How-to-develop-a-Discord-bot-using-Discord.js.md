@@ -75,3 +75,7 @@ client.on("message", async message => {
 node index.js
 ```
 If you want to shut down the bot, simply just hit `Control (Ctrl) + C`.
+
+### Recommendations
+
+There are a ton of tutorials already on the internet. If you have some code errors that you can't fix, you can ask big coding communities like [Stack Overflow](https://stackoverflow.com) or any if you want.
