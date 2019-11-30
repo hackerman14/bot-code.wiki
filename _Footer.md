@@ -1,1 +1,1 @@
-This coding project is owned by Raymond Hsu, this project is created on 2019 September.
+This coding project is owned by Raymond Hsu, and is created on 2019 September.
